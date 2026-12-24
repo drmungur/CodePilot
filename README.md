@@ -254,7 +254,7 @@ Development evidence — screenshots documenting each Bob task session — is in
 
 ```bash
 git clone https://github.com/drmungur/CodePilot.git
-cd Code/Pilot
+cd CodePilot
 ```
 
 ### 2. Start the backend
